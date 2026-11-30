@@ -2,17 +2,17 @@
 
 **Product engineer · AI workflows, analytics and operational tools**
 
-I'm a product engineer with a background in product management and computer engineering. The projects below include a camera-to-report inspection workflow, interactive analytics tools and an experiment on how coding agents respond to feedback.
+I'm a product engineer with a background in product management and computer engineering. I build tools that help people follow a long-running process, whether they're waiting on a coding agent or reviewing an inspection.
 
 ## Selected work
+
+**Run Progress | A timing board for coding agents**
+
+I built a macOS window that shows what Claude Code or Codex is working on, how long each step has taken, and when the agent adds an unexpected step. The standalone demo lets you watch a sample run before installing the skill. [Try the demo](https://github.com/16arsal/run-progress#try-the-demo) · [Install Run Progress](https://github.com/16arsal/run-progress#install)
 
 **Axiom Bee | Industrial inspection**
 
 My final-year project as product lead and primary builder. The prototype takes an image or phone capture through crack detection, evidence review and PDF reporting. [Follow one inspection from input to report](https://16arsal.github.io/axiom-bee-product-case-study/) · [Case study](https://github.com/16arsal/axiom-bee-product-case-study)
-
-**Zeplar | Website**
-
-I worked on the public website for a textile sourcing company. [Visit Zeplar](https://thezeplar.com/)
 
 ## Analytics, policy and AI evaluation
 
@@ -24,9 +24,10 @@ I worked on the public website for a textile sourcing company. [Visit Zeplar](ht
 
 ## Tools I've shipped
 
-- [Run Progress](https://github.com/16arsal/run-progress) gives long coding-agent runs a live timing board with estimates and delays.
 - [Midnight Oil](https://github.com/16arsal/midnight-oil/releases/latest) is a Swift menu bar app that tracks active work after bedtime.
 - [Handoff Doc](https://github.com/16arsal/handoff-doc) turns a product decision into a developer brief and test cases.
+
+I also worked on the public website for [Zeplar](https://thezeplar.com/), a textile sourcing company.
 
 Earlier projects cover [bakery inventory planning](https://github.com/16arsal/bakery-inventory-planning), [retail analytics](https://github.com/16arsal/retail-analytics-dashboard), and [event-driven systems](https://github.com/16arsal/datahive-event-pipeline).
 
