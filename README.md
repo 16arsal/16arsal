@@ -18,7 +18,7 @@ My final-year project as product lead and primary builder. The prototype takes a
 
 | Project | What you can try or check |
 | --- | --- |
-| Signal Rehearsal · analytics | [Replay a week of overdue orders](https://16arsal.github.io/signal-rehearsal/) and see which rule would page the operator. For an example from the wider analytics project, read [how I fixed a chart that put months out of order](https://github.com/16arsal/signal-rehearsal#when-a-chart-put-the-months-out-of-order). |
+| Signal Rehearsal · analytics | [Replay a week of overdue orders](https://16arsal.github.io/signal-rehearsal/) and see which rule would page the operator. In the wider analytics product, a currency field looked filled in while it was empty. [See what I changed after usability testing](https://github.com/16arsal/signal-rehearsal#what-a-usability-test-changed). |
 | Evidence Desk · policy review | [Review two drafts](https://16arsal.github.io/evidence-desk/) and see which wording each decision covers. The [case study](https://github.com/16arsal/evidence-desk) also describes my work designing what happens when a clinician can't find a policy. |
 | Codex prompt experiment · evaluation | I tested three prompt tones on the same two coding tasks. Across 15 main runs, frustrated prompts used about 29% more time and output tokens than calm prompts. Hidden-test scores were close to the ceiling in all three groups. [Explore the results](https://16arsal.github.io/codex-frustration-study/findings.html) · [Inspect the methods](https://github.com/16arsal/codex-frustration-study/blob/main/docs/METHODS.md) |
 
