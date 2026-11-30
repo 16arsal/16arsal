@@ -1,41 +1,22 @@
 # Muhammad Arsal
 
-## Product Manager for AI and data products
+I'm a product engineer with a background in product management and computer engineering. I build tools for people who have to make a call with incomplete information. Two questions behind my recent work are *when is a change in a metric worth an interruption?* and *what evidence does a reviewer need before signing off?*
 
-I turn ambiguous operational problems into clear product decisions: understand the real workflow, isolate the riskiest assumption, choose the smallest useful release, and define the evidence that would justify scaling it. My computer-engineering background helps me collaborate closely with design and engineering, especially on AI-assisted workflows, data products, and internal tools where trust, reliability, and human judgment matter.
+## Product work
 
-## How I work
+| Project | A decision you can try |
+| --- | --- |
+| [Signal Rehearsal](https://github.com/16arsal/signal-rehearsal) | Replay the same week with two alert rules. See which one catches a sustained backlog and which one also flags a one-day spike. |
+| [Evidence Desk](https://github.com/16arsal/evidence-desk) | Review a suggested policy match, record what's missing, and see what happens to that decision when the wording changes. |
+| [Axiom Bee](https://github.com/16arsal/axiom-bee-product-case-study) | Explore an AI-assisted industrial inspection workflow and the evidence a human reviewer needs to act on a finding. |
 
-- Start with the user's decision, current workaround, and cost of failure.
-- Separate observed evidence, assumptions, constraints, and open questions.
-- Compare alternatives and make the tradeoffs explicit.
-- Define outcome metrics and quality guardrails before building.
-- Label results honestly as measured, simulated, or proposed.
-- Treat limitations, exception states, and human handoffs as product requirements.
+## Recent builds and experiments
 
-## Product themes
+- [Midnight Oil](https://github.com/16arsal/midnight-oil) is a macOS menu bar lamp that burns oil while I'm working past bedtime. Stepping away from the keyboard pauses the burn.
+- [Run Progress](https://github.com/16arsal/run-progress) puts long Claude Code and Codex runs on a Formula 1 timing board. I can glance up and see which step is running late.
+- [Does frustration make Codex better?](https://github.com/16arsal/codex-frustration-study) I tried the same two coding tasks in three tones and scored the results with hidden tests and blind review. The clearest difference in this small experiment was how much time and compute the agent used.
+- [Handoff Doc](https://github.com/16arsal/handoff-doc) is a writing tool for product handoffs. It walks the next reader from the problem through the screen behavior to the test cases.
 
-- **AI-assisted B2B workflows** with meaningful human review and traceable evidence.
-- **Data products** that turn messy inputs into operational decisions.
-- **Internal platforms** where reliability, permissions, and auditability are part of the user experience.
-
-## Selected product case studies
-
-| Case study | Product question | What it demonstrates |
-| --- | --- | --- |
-| [Axiom Bee AI Inspection](https://github.com/16arsal/axiom-bee-product-case-study) | How can AI accelerate industrial inspection without hiding uncertainty or removing human accountability? | Workflow framing, human review, evidence traceability, risk, and rollout thinking |
-| [Bakery Inventory Decision Support](https://github.com/16arsal/OM_Bakery_Operations_Project) | How should a bakery prioritize inventory when demand and operating assumptions are uncertain? | Prioritization, service/cost tradeoffs, transparent assumptions, and decision support |
-| [Retail Analytics Decision Support](https://github.com/16arsal/DBA) | Which data and metrics help retail operators make better daily decisions? | Metric definition, data quality, analytical modeling, and dashboard design |
-| [DataHive Event Platform](https://github.com/16arsal/350_datahive_lakehouse_logging) | What must a distributed system record so teams can trust and operate it? | Event contracts, auditability, reliability, and failure-aware platform thinking |
-
-## Evidence standard
-
-These repositories include prototypes and academic projects. Each case study distinguishes verified behavior from assumptions, synthetic inputs, and proposed improvements. I do not present simulated results as production outcomes.
-
-## Technical foundation
-
-Computer engineering, Python, JavaScript, SQL, cloud systems, analytics pipelines, computer vision, and UX-focused implementation. I use this foundation to ask better product questions and work effectively across product, design, data, and engineering.
-
-## Connect
+Earlier work includes [bakery inventory planning](https://github.com/16arsal/OM_Bakery_Operations_Project), [retail analytics](https://github.com/16arsal/DBA), and an [event-driven data platform](https://github.com/16arsal/350_datahive_lakehouse_logging).
 
 [LinkedIn](https://www.linkedin.com/in/muhammadarsal16/) · [Email](mailto:muhammadarsal28@gmail.com)
