@@ -2,17 +2,17 @@
 
 **Product engineer · AI workflows, analytics and operational tools**
 
-I combine product management and computer engineering. In my industrial inspection capstone, I designed the workflow an operator follows from camera capture to a reviewable report.
+I'm a product engineer with a background in product management and computer engineering. The projects below include a camera-to-report inspection workflow, interactive analytics tools and an experiment on how coding agents respond to feedback.
 
 ## Selected work
-
-**Zeplar | Website**
-
-I worked on the public website for a textile sourcing company. [Visit Zeplar](https://thezeplar.com/)
 
 **Axiom Bee | Industrial inspection**
 
 My final-year project as product lead and primary builder. The prototype takes an image or phone capture through crack detection, evidence review and PDF reporting. [Follow one inspection from input to report](https://16arsal.github.io/axiom-bee-product-case-study/) · [Case study](https://github.com/16arsal/axiom-bee-product-case-study)
+
+**Zeplar | Website**
+
+I worked on the public website for a textile sourcing company. [Visit Zeplar](https://thezeplar.com/)
 
 ## Analytics, policy and AI evaluation
 
@@ -28,6 +28,6 @@ My final-year project as product lead and primary builder. The prototype takes a
 - [Midnight Oil](https://github.com/16arsal/midnight-oil/releases/latest) is a Swift menu bar app that tracks active work after bedtime.
 - [Handoff Doc](https://github.com/16arsal/handoff-doc) turns a product decision into a developer brief and test cases.
 
-Earlier projects cover [bakery inventory planning](https://github.com/16arsal/OM_Bakery_Operations_Project), [retail analytics](https://github.com/16arsal/DBA), and [event-driven systems](https://github.com/16arsal/350_datahive_lakehouse_logging).
+Earlier projects cover [bakery inventory planning](https://github.com/16arsal/bakery-inventory-planning), [retail analytics](https://github.com/16arsal/retail-analytics-dashboard), and [event-driven systems](https://github.com/16arsal/datahive-event-pipeline).
 
 [LinkedIn](https://www.linkedin.com/in/muhammadarsal16/) · [Email](mailto:muhammadarsal28@gmail.com)
