@@ -1,22 +1,33 @@
 # Muhammad Arsal
 
-I'm a product engineer with a background in product management and computer engineering. I build tools for people who have to make a call with incomplete information. Two questions behind my recent work are *when is a change in a metric worth an interruption?* and *what evidence does a reviewer need before signing off?*
+**Product engineer · AI workflows, analytics and operational tools**
 
-## Product work
+I combine product management and computer engineering. In my industrial inspection capstone, I designed the workflow an operator follows from camera capture to a reviewable report.
 
-| Project | A decision you can try |
+## Selected work
+
+**Zeplar | Website**
+
+I worked on the public website for a textile sourcing company. [Visit Zeplar](https://thezeplar.com/)
+
+**Axiom Bee | Industrial inspection**
+
+My final-year project as product lead and primary builder. The prototype takes an image or phone capture through crack detection, evidence review and PDF reporting. [Follow one inspection from input to report](https://16arsal.github.io/axiom-bee-product-case-study/) · [Case study](https://github.com/16arsal/axiom-bee-product-case-study)
+
+## Analytics, policy and AI evaluation
+
+| Project | What you can try or check |
 | --- | --- |
-| [Signal Rehearsal](https://github.com/16arsal/signal-rehearsal) | Replay the same week with two alert rules. See which one catches a sustained backlog and which one also flags a one-day spike. |
-| [Evidence Desk](https://github.com/16arsal/evidence-desk) | Review a suggested policy match, record what's missing, and see what happens to that decision when the wording changes. |
-| [Axiom Bee](https://github.com/16arsal/axiom-bee-product-case-study) | Explore an AI-assisted industrial inspection workflow and the evidence a human reviewer needs to act on a finding. |
+| Signal Rehearsal · analytics | [Replay a week of overdue orders](https://16arsal.github.io/signal-rehearsal/) and see which rule would page the operator. For an example from the wider analytics project, read [how I fixed a chart that put months out of order](https://github.com/16arsal/signal-rehearsal#when-a-chart-put-the-months-out-of-order). |
+| Evidence Desk · policy review | [Review two drafts](https://16arsal.github.io/evidence-desk/) and see which wording each decision covers. The [case study](https://github.com/16arsal/evidence-desk) also describes my work designing what happens when a clinician can't find a policy. |
+| Codex prompt experiment · evaluation | I tested three prompt tones on the same two coding tasks. Across 15 main runs, frustrated prompts used about 29% more time and output tokens than calm prompts. Hidden-test scores were close to the ceiling in all three groups. [Explore the results](https://16arsal.github.io/codex-frustration-study/findings.html) · [Inspect the methods](https://github.com/16arsal/codex-frustration-study/blob/main/docs/METHODS.md) |
 
-## Recent builds and experiments
+## Tools I've shipped
 
-- [Midnight Oil](https://github.com/16arsal/midnight-oil) is a macOS menu bar lamp that burns oil while I'm working past bedtime. Stepping away from the keyboard pauses the burn.
-- [Run Progress](https://github.com/16arsal/run-progress) puts long Claude Code and Codex runs on a Formula 1 timing board. I can glance up and see which step is running late.
-- [Does frustration make Codex better?](https://github.com/16arsal/codex-frustration-study) I tried the same two coding tasks in three tones and scored the results with hidden tests and blind review. The clearest difference in this small experiment was how much time and compute the agent used.
-- [Handoff Doc](https://github.com/16arsal/handoff-doc) is a writing tool for product handoffs. It walks the next reader from the problem through the screen behavior to the test cases.
+- [Run Progress](https://github.com/16arsal/run-progress) gives long coding-agent runs a live timing board with estimates and delays.
+- [Midnight Oil](https://github.com/16arsal/midnight-oil/releases/latest) is a Swift menu bar app that tracks active work after bedtime.
+- [Handoff Doc](https://github.com/16arsal/handoff-doc) turns a product decision into a developer brief and test cases.
 
-Earlier work includes [bakery inventory planning](https://github.com/16arsal/OM_Bakery_Operations_Project), [retail analytics](https://github.com/16arsal/DBA), and an [event-driven data platform](https://github.com/16arsal/350_datahive_lakehouse_logging).
+Earlier projects cover [bakery inventory planning](https://github.com/16arsal/OM_Bakery_Operations_Project), [retail analytics](https://github.com/16arsal/DBA), and [event-driven systems](https://github.com/16arsal/350_datahive_lakehouse_logging).
 
 [LinkedIn](https://www.linkedin.com/in/muhammadarsal16/) · [Email](mailto:muhammadarsal28@gmail.com)
